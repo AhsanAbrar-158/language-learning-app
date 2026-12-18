@@ -1,0 +1,6 @@
+{
+  "name": "Polyglot AI – Your Personal AI Teacher",
+  "description": "Learn any subject or language with a personalized multilingual AI teacher supporting 14 languages, voice tutoring, interactive quizzes, homework photo review, and custom study plans.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
